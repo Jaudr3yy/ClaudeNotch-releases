@@ -35,7 +35,7 @@
 | Feature | |
 | --- | --- |
 | 📊 **Today at a glance** | Tokens, replies and cache reads for today, the last 5 hours and the week, with a 7-day bar chart. |
-| ⏱️ **Plan limits** | Your 5-hour and weekly usage with time until each resets. |
+| ⏱️ **Plan limits** | Your 5-hour, weekly and per-model limits with time until each resets. **Refresh** re-checks them; **Set up** has Claude connect live numbers for you. |
 | 🟠 **Running sessions** | Every Claude Code session, in Terminal or the Claude app, with its folder and whether it's busy or idle. Click one to jump straight to it. Hide Claude app sessions if you only want Terminal. |
 | ⚡ **One click away** | **New Terminal** opens a fresh window; **New Claude tab** adds a tab running `claude` to the Terminal window you already have open. |
 | 🫥 **Out of the way** | Lives in the notch: no Dock icon, no menu bar clutter. Optional *Open at login*. |
