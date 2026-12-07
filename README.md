@@ -28,7 +28,7 @@
 
 ## ✨ What it does
 
-|  |  |
+| Feature | |
 | --- | --- |
 | 📊 **Today at a glance** | Tokens, replies and cache reads for today, the last 5 hours and the week, with a 7-day bar chart. |
 | ⏱️ **Plan limits** | Your 5-hour and weekly usage with time until each resets. |
