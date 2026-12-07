@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" width="760" alt="ClaudeNotch: a black panel dropping out of the MacBook notch, showing today's Claude Code tokens, plan limits and running sessions">
+  <img src="assets/icon.png" width="128" alt="ClaudeNotch icon">
 </p>
 
 <h1 align="center">ClaudeNotch</h1>
@@ -24,6 +24,10 @@
   <img src="https://img.shields.io/badge/updates-automatic-111?style=flat-square" alt="Automatic updates">
 </p>
 
+<p align="center">
+  <img src="assets/hero.png" width="760" alt="ClaudeNotch: a black panel dropping out of the MacBook notch, showing today's Claude Code tokens, plan limits and running sessions">
+</p>
+
 ---
 
 ## ✨ What it does
@@ -32,8 +36,8 @@
 | --- | --- |
 | 📊 **Today at a glance** | Tokens, replies and cache reads for today, the last 5 hours and the week, with a 7-day bar chart. |
 | ⏱️ **Plan limits** | Your 5-hour and weekly usage with time until each resets. |
-| 🟠 **Running sessions** | Every open Claude Code session, its folder and whether it's busy or idle. Click one to jump to its Terminal tab. |
-| ⚡ **One-click tabs** | **New tab** and **New Claude tab** open straight into Terminal. |
+| 🟠 **Running sessions** | Every Claude Code session, in Terminal or the Claude app, with its folder and whether it's busy or idle. Click one to jump straight to it. Hide Claude app sessions if you only want Terminal. |
+| ⚡ **One click away** | **New Terminal** opens a fresh window; **New Claude tab** adds a tab running `claude` to the Terminal window you already have open. |
 | 🫥 **Out of the way** | Lives in the notch: no Dock icon, no menu bar clutter. Optional *Open at login*. |
 | 🔄 **Updates itself** | New versions download quietly and install the next time it quits. |
 
@@ -53,23 +57,33 @@ The first time you use the tab buttons, macOS asks to let ClaudeNotch use **Acce
 - A MacBook with a notch, on **Apple Silicon**, running **macOS 14 Sonoma** or later
 - **[Claude Code](https://claude.com/claude-code)**, used in the built-in **Terminal** app
 
-## 📈 Live plan limits (optional)
+## 🤖 Ask your agent for help
 
-Out of the box, plan limits come from what Claude Code last cached, which refreshes when you run `/usage`. For live numbers, let Claude Code hand them to ClaudeNotch through its status line:
+### Live plan limits
 
-```bash
-cp ~/Downloads/ClaudeNotch/statusline.sh ~/.claude/notch-statusline.sh
-chmod +x ~/.claude/notch-statusline.sh
+Out of the box, plan limits come from what Claude Code last cached, which only refreshes when you run `/usage`. For live numbers, ClaudeNotch reads them from Claude Code's status line. Paste this into Claude Code and it sets everything up for you:
+
+```text
+Set up live plan limits for ClaudeNotch (a Mac app that reads ~/.claude/notch-status.json).
+
+1. Create ~/.claude/notch-statusline.sh with exactly this content and make it executable:
+
+#!/bin/sh
+# Saves Claude Code's status line input (it includes rate_limits) for ClaudeNotch.
+umask 077
+out="$HOME/.claude/notch-status.json"
+cat > "$out.$$" && mv "$out.$$" "$out"
+
+2. In ~/.claude/settings.json, set "statusLine" to
+   { "type": "command", "command": "~/.claude/notch-statusline.sh" }
+   and keep every other setting as it is.
+
+3. If I already have a statusLine, don't drop it: change the script so it saves the
+   input to the file AND pipes the same input to my existing command, so my status
+   line keeps showing what it shows now. Tell me what you changed.
 ```
 
-Then add this to `~/.claude/settings.json`:
-
-```json
-"statusLine": { "type": "command", "command": "~/.claude/notch-statusline.sh" }
-```
-
-> [!NOTE]
-> This replaces any status line you already have, and it prints nothing, so Claude Code's status line goes blank.
+Within a minute of your next Claude Code reply, the panel says **Plan limits · checked just now**.
 
 ## 🔒 Privacy
 
