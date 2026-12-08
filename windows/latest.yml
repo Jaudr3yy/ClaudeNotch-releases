@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.0/ClaudeNotch-Setup-1.0.0.exe
+    sha512: 4xaIeWsS/sg/LT2PH2hsTW45D3Py7K6WkmgqFoKkHPaKa7eMVSUtE9wmKvOl9/nX9t4Yy9x4bdoeK2kJrb7CUA==
+    size: 123044992
+path: https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.0/ClaudeNotch-Setup-1.0.0.exe
+sha512: 4xaIeWsS/sg/LT2PH2hsTW45D3Py7K6WkmgqFoKkHPaKa7eMVSUtE9wmKvOl9/nX9t4Yy9x4bdoeK2kJrb7CUA==
+releaseDate: '2026-12-08T19:59:10.286Z'
