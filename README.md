@@ -7,12 +7,16 @@
 <p align="center">
   <b>Your Claude Code dashboard, tucked into the MacBook notch.</b><br>
   Hover the notch to see today's tokens, your plan limits and every running session.<br>
-  Open a new Claude tab in one click.
+  Open a new Claude tab in one click.<br>
+  Also on Windows, where it drops from the top of the screen.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/latest/download/ClaudeNotch.zip">
+  <a href="https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/latest/download/ClaudeNotch.dmg">
     <img src="https://img.shields.io/badge/Download_for_macOS-D97757?style=for-the-badge&logo=apple&logoColor=white" height="48" alt="Download for macOS">
+  </a>
+  <a href="https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.0/ClaudeNotch-Setup-1.0.0.exe">
+    <img src="https://img.shields.io/badge/Download_for_Windows-111?style=for-the-badge" height="48" alt="Download for Windows">
   </a>
 </p>
 
@@ -43,8 +47,8 @@
 
 ## 📦 Install
 
-1. **[Download ClaudeNotch.zip](https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/latest/download/ClaudeNotch.zip)** and unzip it.
-2. Drag **ClaudeNotch.app** into **Applications**, then open it from there.
+1. **[Download ClaudeNotch.dmg](https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/latest/download/ClaudeNotch.dmg)** and open it.
+2. Drag **ClaudeNotch** onto the **Applications** folder next to it, then open it from Applications.
 3. Move your pointer to the notch. That's it.
 
 The first time you use the tab buttons, macOS asks to let ClaudeNotch use **Accessibility** and control **Terminal**. Allow both; it only needs them for opening and switching tabs.
@@ -56,6 +60,15 @@ The first time you use the tab buttons, macOS asks to let ClaudeNotch use **Acce
 
 - A MacBook with a notch, on **Apple Silicon**, running **macOS 14 Sonoma** or later
 - **[Claude Code](https://claude.com/claude-code)**, used in the built-in **Terminal** app
+
+### Windows
+
+1. **[Download the Windows installer](https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.0/ClaudeNotch-Setup-1.0.0.exe)** and run it. It installs for your account and opens straight away.
+2. Rest your pointer on the small black tab at the top centre of your main screen.
+
+Windows may say it **protected your PC**, because the installer isn't signed yet: click **More info**, then **Run anyway**. Updates install by themselves after that.
+
+New tabs and windows open in **Windows Terminal** (PowerShell if it isn't installed). Clicking a session brings its window to the front; Windows Terminal can't be told which tab, so you may need to pick the tab yourself. Needs 64-bit **Windows 10 or 11** and **[Claude Code](https://claude.com/claude-code)**.
 
 ## 🤖 Ask your agent for help
 
@@ -87,11 +100,11 @@ Within a minute of your next Claude Code reply, the panel says **Plan limits · 
 
 ## 🔒 Privacy
 
-Everything ClaudeNotch shows is read from files Claude Code already keeps on your Mac, in `~/.claude`. It never reads your login, never sends your usage anywhere, and has no analytics. The only thing it fetches is the update feed from this repository.
+Everything ClaudeNotch shows is read from files Claude Code already keeps on your computer, in `~/.claude`. It never reads your login, never sends your usage anywhere, and has no analytics. The only thing it fetches is the update feed from this repository.
 
 ## 🧹 Uninstall
 
-Quit it from the panel, then drag **ClaudeNotch** from Applications to the Trash. If you set up live limits, remove the `statusLine` entry from `~/.claude/settings.json`.
+Quit it from the panel, then drag **ClaudeNotch** from Applications to the Trash (on Windows: **Settings → Apps → Installed apps → ClaudeNotch → Uninstall**). If you set up live limits, remove the `statusLine` entry from `~/.claude/settings.json`.
 
 ---
 
