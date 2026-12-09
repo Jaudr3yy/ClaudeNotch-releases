@@ -15,7 +15,7 @@
   <a href="https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/latest/download/ClaudeNotch.dmg">
     <img src="https://img.shields.io/badge/Download_for_macOS-D97757?style=for-the-badge&logo=apple&logoColor=white" height="48" alt="Download for macOS">
   </a>
-  <a href="https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.0/ClaudeNotch-Setup-1.0.0.exe">
+  <a href="https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.1/ClaudeNotch-Setup-1.0.1.exe">
     <img src="https://img.shields.io/badge/Download_for_Windows-111?style=for-the-badge" height="48" alt="Download for Windows">
   </a>
 </p>
@@ -63,7 +63,7 @@ The first time you use the tab buttons, macOS asks to let ClaudeNotch use **Acce
 
 ### Windows
 
-1. **[Download the Windows installer](https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.0/ClaudeNotch-Setup-1.0.0.exe)** and run it. It installs for your account and opens straight away.
+1. **[Download the Windows installer](https://github.com/Jaudr3yy/ClaudeNotch-releases/releases/download/windows-v1.0.1/ClaudeNotch-Setup-1.0.1.exe)** and run it. It installs for your account and opens straight away.
 2. Rest your pointer on the small black tab at the top centre of your main screen.
 
 Windows may say it **protected your PC**, because the installer isn't signed yet: click **More info**, then **Run anyway**. Updates install by themselves after that.
